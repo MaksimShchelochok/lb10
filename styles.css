@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    background-color: #eeeeee;
+    color: #000000;
+    font: 16px/1.5 Arial, sans-serif;
+}
+
+header, footer {
+    background-color: #253247;
+    color: #ffffff;
+    padding: 12px 20px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+header img {
+    display: block;
+    background-color: #ffffff;
+    padding: 8px;
+    max-width: 100%;
+    height: auto;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+header p {
+    margin: 4px 0 0;
+}
+
+main {
+    background-color: #eeeeee;
+    color: #000000;
+    padding: 0 20px 70px;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #000000;
+    padding: 4px 10px;
+    text-align: center;
+}
+
+textarea {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 650px;
+    margin: 8px 0;
+    font: inherit;
+}
+
+button, .button {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #253247;
+    color: white;
+    font: inherit;
+    text-decoration: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.source {
+    color: #274c85;
+    font-style: italic;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+td {
+    overflow-wrap: anywhere;
+}
+
+.button {
+    margin-top: 16px;
+}
